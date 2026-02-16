@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+<body>
+
+    <header class="top-bar sticky-top">
+        <div class="left-actions">
+            <a href="index.html" class="back-btn">
+                <span class="material-icons-round">arrow_back</span>
+            </a>
+            <div class="user-info-mini">
+                <span id="currentUserAvatar" class="mini-avatar">👤</span>
+                <span id="currentUserName" class="mini-name">Usuario</span>
+            </div>
+        </div>
+        <button onclick="resetWeek()" class="btn-danger-outline">
+            Reiniciar
+        </button>
+    </header>
+
+    <main class="tasks-container">
+        
+        <div class="page-title">
+            <h1>Obligaciones</h1>
+            <p>Toca para completar</p>
+        </div>
+
+        <section class="zone-card">
+            <div class="zone-header">
+                <span class="zone-icon">🛁</span>
+                <h2>Baño</h2>
+            </div>
+            <div class="task-grid">
+                <button class="task-item" onclick="toggleTask(this)" data-id="banio-lavabo">
+                    <div class="check-circle"><span class="material-icons-round">check</span></div>
+                    <span class="task-text">Limpiar Lavabo</span>
+                </button>
+                <button class="task-item" onclick="toggleTask(this)" data-id="banio-toallas">
+                    <div class="check-circle"><span class="material-icons-round">check</span></div>
+                    <span class="task-text">Cambiar Toallas</span>
+                </button>
+                <button class="task-item" onclick="toggleTask(this)" data-id="banio-piso">
+                    <div class="check-circle"><span class="material-icons-round">check</span></div>
+                    <span class="task-text">Trapear Piso</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="zone-card">
+            <div class="zone-header">
+                <span class="zone-icon">🍷</span>
+                <h2>Barra / Cocina</h2>
+            </div>
+            <div class="task-grid">
+                <button class="task-item" onclick="toggleTask(this)" data-id="barra-limpiar">
+                    <div class="check-circle"><span class="material-icons-round">check</span></div>
+                    <span class="task-text">Limpiar Superficie</span>
+                </button>
+                <button class="task-item" onclick="toggleTask(this)" data-id="barra-trastes">
+                    <div class="check-circle"><span class="material-icons-round">check</span></div>
+                    <span class="task-text">Lavar Vasos</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="zone-card">
+            <div class="zone-header">
+                <span class="zone-icon">🛋️</span>
+                <h2>Sala</h2>
+            </div>
+            <div class="task-grid">
+                <button class="task-item" onclick="toggleTask(this)" data-id="sala-aspirar">
+                    <div class="check-circle"><span class="material-icons-round">check</span></div>
+                    <span class="task-text">Aspirar Alfombra</span>
+                </button>
+                <button class="task-item" onclick="toggleTask(this)" data-id="sala-cojines">
+                    <div class="check-circle"><span class="material-icons-round">check</span></div>
+                    <span class="task-text">Acomodar Cojines</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

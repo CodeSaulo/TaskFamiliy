@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Familia Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+<body>
+
+    <div id="userSelector" class="user-overlay">
+        <div class="user-modal">
+            <h2>¿Quién eres?</h2>
+            <div class="profiles-grid">
+                <div class="profile-card" onclick="selectUser('Chaul', '👨🏻‍💻')">
+                    <div class="avatar">👨🏻‍💻</div>
+                    <span>Chaul</span>
+                </div>
+                <div class="profile-card" onclick="selectUser('Mamá', '👩🏻')">
+                    <div class="avatar">👩🏻</div>
+                    <span>Mamá</span>
+                </div>
+                <div class="profile-card" onclick="selectUser('Rebe', '🎨')">
+                    <div class="avatar">🎨</div>
+                    <span>Rebe</span>
+                </div>
+                <div class="profile-card" onclick="selectUser('Tatis', '🎮')">
+                    <div class="avatar">🎮</div>
+                    <span>Tatis</span>
+                </div>
+                <div class="profile-card" onclick="selectUser('Momis', '🎧')">
+                    <div class="avatar">🎧</div>
+                    <span>Momis</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="appDashboard" class="dashboard-container hidden">
+        
+        <header class="top-bar">
+            <div class="user-info" onclick="logout()">
+                <span id="currentUserAvatar" class="small-avatar">👤</span>
+                <div class="greeting">
+                    <small>Hola,</small>
+                    <strong id="currentUserName">Usuario</strong>
+                </div>
+            </div>
+            <button class="icon-btn" onclick="logout()" title="Cambiar usuario">
+                <span class="material-icons-round">logout</span>
+            </button>
+        </header>
+
+        <main class="bento-grid">
+            
+            <div class="bento-card progress-card">
+                <div class="card-header">
+                    <h3>Progreso Familiar</h3>
+                    <span class="material-icons-round icon-bg">insights</span>
+                </div>
+                <div class="big-percent" id="dashboardPercent">0%</div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="dashboardBar" style="width: 0%"></div>
+                </div>
+                <p class="subtitle" id="dashboardText">¡A darle átomos!</p>
+            </div>
+
+            <a href="obligaciones.html" class="bento-card action-card blue-gradient">
+                <div class="card-content">
+                    <span class="material-icons-round big-icon">checklist</span>
+                    <h2>Mis Tareas</h2>
+                    <p>Marcar lo que ya hice hoy</p>
+                </div>
+                <span class="material-icons-round arrow">arrow_forward</span>
+            </a>
+
+            <div class="bento-card reward-card">
+                <span class="emoji-reward">📺🍿</span>
+                <div class="reward-info">
+                    <h3>Meta Semanal</h3>
+                    <p>Noche de Pelis con palomitas</p>
+                </div>
+            </div>
+
+            <div class="bento-card note-card">
+                <h3>📢 Aviso</h3>
+                <p>"Recuerden lavarse los dientes 3 veces al dia."</p>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
